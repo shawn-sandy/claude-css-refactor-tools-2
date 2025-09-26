@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "command": "node .claude/hooks/css-refactor-hook.js",
+        "matchers": [
+          {
+            "type": "ToolName",
+            "pattern": "FileEditor"
+          }
+        ]
+      }
+    ]
+  }
+}

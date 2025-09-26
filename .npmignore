@@ -1,0 +1,7 @@
+tests/
+examples/
+docs/
+*.log
+.github/
+.vscode/
+.idea/
